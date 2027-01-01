@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Lynx Studio
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape **Lynx Studio**!
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement you'd like added.
+      placeholder: Describe your idea...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use case / Why it helps
+      description: What problem does this solve or how does it improve your workflow?
+      placeholder: Explain your workflow or pain point...
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Optional app version and OS context.
+      render: markdown
+    validations:
+      required: false
