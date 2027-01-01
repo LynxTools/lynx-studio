@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Lynx Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in **Lynx Studio**!
+        Please make sure no passwords, tokens, IP addresses, or private hostnames are included.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug and what you expected to happen.
+      placeholder: Describe the issue...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Optional steps that trigger the issue.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment & Diagnostics
+      description: App version, OS, and active protocol (auto-filled when submitted from Lynx Studio).
+      render: markdown
+    validations:
+      required: false
